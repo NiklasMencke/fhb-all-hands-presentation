@@ -61,6 +61,7 @@ export function SkillsSlide() {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skills.slice(0, 3).map((skill, index) => {
             const Icon = skill.icon
+
             return (
               <motion.div
                 key={skill.title}
@@ -102,6 +103,7 @@ export function SkillsSlide() {
         <div className="mt-6 flex justify-center gap-6">
           {skills.slice(3).map((skill, index) => {
             const Icon = skill.icon
+
             return (
               <motion.div
                 key={skill.title}
