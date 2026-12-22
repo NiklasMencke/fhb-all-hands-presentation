@@ -47,6 +47,7 @@ export function PhoenixSlide() {
         <div className="mb-12 grid gap-6 md:grid-cols-3">
           {reflectionSteps.map((step, index) => {
             const Icon = step.icon
+
             return (
               <motion.div
                 key={step.title}

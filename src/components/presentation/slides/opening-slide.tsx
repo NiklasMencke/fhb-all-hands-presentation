@@ -45,6 +45,7 @@ export function OpeningSlide() {
           } else {
             clearInterval(typeInterval)
             setTimeout(() => setIsDeleting(true), 3000)
+
             return prev
           }
         })
@@ -61,6 +62,7 @@ export function OpeningSlide() {
             clearInterval(deleteInterval)
             setIsDeleting(false)
             setCurrentWordIndex((prevIndex) => (prevIndex + 1) % rotatingWords.length)
+
             return prev
           }
         })
